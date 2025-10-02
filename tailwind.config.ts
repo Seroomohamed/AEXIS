@@ -57,6 +57,16 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "space-black": "hsl(var(--space-black))",
+        "deep-space": "hsl(var(--deep-space))",
+        "electric-blue": "hsl(var(--electric-blue))",
+        "neon-purple": "hsl(var(--neon-purple))",
+        "crisp-white": "hsl(var(--crisp-white))",
+        "cool-gray": "hsl(var(--cool-gray))",
+      },
+      fontFamily: {
+        orbitron: ["Orbitron", "sans-serif"],
+        inter: ["Inter", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",
